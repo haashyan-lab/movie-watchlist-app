@@ -1,9 +1,9 @@
-﻿# CineVault — Movie Search & Watchlist App
+# CineVault — Movie Search & Watchlist App
 
 A responsive React web application to search movies, series, and episodes using the OMDb API, explore full movie details, and manage a persistent personal watchlist.
 
 ## Live Demo
-- **Deployed App:** https://movie-watchlist-app.vercel.app *(update after Vercel deploy)*
+- **Deployed App:** https://cinebox-watchlist.vercel.app
 
 ## Features
 - **Debounced Search:** 500ms debounced search input to avoid redundant API calls
